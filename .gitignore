@@ -1,0 +1,31 @@
+# secrets / env
+.env
+.env.local
+*.pem
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+
+# downloaded source datasets (never commit raw source data)
+.ingestion_cache/
+
+# node
+node_modules/
+dist/
+.vite/
+coverage/
+
+# tooling / os
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
